@@ -1,0 +1,693 @@
+<!--
+FICHIER : competences.html
+LANGAGE : HTML5
+
+DESCRIPTION :
+Page présentant les compétences techniques, informatiques
+et personnelles développées pendant la formation.
+
+CONTENU ATTENDU :
+
+1. RÉSEAUX INFORMATIQUES
+- Adressage IPv4.
+- Modèle OSI.
+- Modèle TCP/IP.
+- Protocoles réseau.
+- Fonctionnement des équipements réseau.
+
+2. SYSTÈMES D'EXPLOITATION
+- Linux Debian.
+- Commandes terminal.
+- Gestion des fichiers.
+- Gestion des utilisateurs et groupes.
+- Permissions et droits d'accès.
+
+3. PROGRAMMATION
+- Python.
+- Variables et types de données.
+- Conditions et boucles.
+- Fonctions.
+- Manipulation de données.
+
+4. VIRTUALISATION
+- VirtualBox.
+- Machines virtuelles.
+- Installation de systèmes Linux.
+- Configuration d'environnements de test.
+
+5. CYBERSÉCURITÉ
+- Sensibilisation aux cyberattaques.
+- Phishing, smishing et vishing.
+- Attaques DDoS.
+- Sécurité des systèmes et réseaux.
+
+6. COMPÉTENCES PERSONNELLES
+- Travail en équipe.
+- Organisation.
+- Autonomie.
+- Recherche et résolution de problèmes.
+
+STRUCTURE :
+- Présentation générale.
+- Catégories de compétences.
+- Description de chaque compétence.
+- Exemples de mise en pratique.
+- Niveau d'acquisition.
+
+OBJECTIF :
+Démontrer les connaissances et les capacités techniques
+de l'étudiant à travers des exemples concrets.
+
+CONTRAINTES :
+Ne pas présenter une compétence comme maîtrisée si elle
+est encore en cours d'apprentissage.
+-->
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences | Portfolio BUT R&T</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BARRE LATERALE -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">&lt;/&gt;</div>
+            <span>PORTFOLIO<span class="blue">.DEV</span></span>
+        </div>
+
+        <div class="profile">
+            <div class="profile-picture">MB</div>
+            <div>
+                <strong>Étudiant BUT R&T</strong>
+                <p>Réseaux & Cybersécurité</p>
+            </div>
+        </div>
+        <nav class="navigation">
+
+            <p class="nav-title">MENU PRINCIPAL</p>
+
+            <a href="index.html" class="nav-link active">
+                <span>⌂</span> Accueil
+            </a>
+
+            <a href="parcours.html" class="nav-link">
+                <span>▤</span> Mon parcours
+            </a>
+
+            <a href="competences.html" class="nav-link">
+                <span>⌘</span> Compétences
+            </a>
+
+            <a href="projets.html" class="nav-link">
+                <span>◈</span> Mes projets
+            </a>
+
+            <a href="professionnel.html" class="nav-link">
+                <span>◎</span> Projet professionnel
+            </a>
+
+            <a href="interview.html" class="nav-link">
+                <span>▣</span> Interviews
+            </a>
+
+            <a href="developpement.html" class="nav-link">
+                <span>◉</span> Développement
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                <span>✉</span> Contact
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>BUT Réseaux & Télécommunications</p>
+            <p>IUT de Béziers</p>
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENU PRINCIPAL -->
+
+    <main class="main-content">
+
+        <!-- INTRODUCTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="section-label">
+                    <span class="status-dot"></span>
+                    MES CONNAISSANCES TECHNIQUES
+                </p>
+
+                <h1>
+                    Mes <span class="blue">compétences</span>
+                </h1>
+
+                <p class="hero-description">
+                    Au cours de ma première année de BUT Réseaux
+                    et Télécommunications, je développe progressivement
+                    des compétences dans les domaines des réseaux,
+                    de l'informatique, de la programmation et des systèmes.
+                </p>
+
+                <p class="hero-description">
+                    Cette page présente les connaissances acquises,
+                    les outils que j'utilise et les domaines que
+                    je souhaite approfondir.
+                </p>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="terminal">
+
+                    <div class="terminal-header">
+                        <span class="green">●</span>
+                        <span class="green">●</span>
+                        <span class="green">●</span>
+                        <span>competences.sh</span>
+                    </div>
+
+                    <div class="terminal-content">
+                        <p><span class="green">user@portfolio</span>:~$ skills --list</p>
+                        <p>Réseaux informatiques</p>
+                        <p>Programmation Python</p>
+                        <p>Linux / Debian</p>
+                        <p>Virtualisation</p>
+                        <p>Analyse réseau</p>
+                        <p><span class="green">user@portfolio</span>:~$ <span class="cursor">_</span></p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- PRESENTATION GENERALE -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>Mon évolution technique</h2>
+                <p class="section-description">
+                    Les principales connaissances développées
+                    depuis le début de ma formation.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Réseaux informatiques</h3>
+                    <p>
+                        Comprendre le fonctionnement des réseaux,
+                        l'adressage IP et les principaux protocoles
+                        de communication.
+                    </p>
+                    <span class="project-category">Bonnes bases</span>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🐍</div>
+                    <h3>Programmation Python</h3>
+                    <p>
+                        Concevoir des programmes simples en réponse
+                        à un cahier des charges et résoudre des
+                        problèmes par programmation.
+                    </p>
+                    <span class="project-category">Bonnes bases</span>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Linux / Debian</h3>
+                    <p>
+                        Découvrir l'environnement Linux, utiliser
+                        le terminal et apprendre les commandes
+                        principales du système.
+                    </p>
+                    <span class="project-category">En apprentissage</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESEAUX INFORMATIQUES -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>01. Réseaux informatiques</h2>
+                <p class="section-description">
+                    Compréhension des mécanismes fondamentaux
+                    permettant aux équipements de communiquer.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Adressage IPv4</h3>
+                    <p>
+                        Comprendre le fonctionnement des adresses IP,
+                        leur attribution et leur utilisation
+                        dans un réseau informatique.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🔄</div>
+                    <h3>Protocoles réseau</h3>
+                    <p>
+                        Découverte du fonctionnement de DHCP et
+                        compréhension du rôle des serveurs dans
+                        l'attribution des paramètres réseau.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">📡</div>
+                    <h3>Modèles réseau</h3>
+                    <p>
+                        Étude des modèles OSI et TCP/IP afin
+                        de comprendre les différentes couches
+                        de communication.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🖧</div>
+                    <h3>Équipements réseau</h3>
+                    <p>
+                        Découverte du rôle des équipements
+                        réseau et de leur fonctionnement
+                        dans une infrastructure informatique.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SYSTEMES D'EXPLOITATION -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>02. Systèmes d'exploitation</h2>
+                <p class="section-description">
+                    Initiation à l'utilisation et à l'administration
+                    d'un environnement Linux.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🐧</div>
+                    <h3>Linux Debian</h3>
+                    <p>
+                        Découverte du système Debian, de son
+                        fonctionnement et de son environnement
+                        en ligne de commande.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">⌨</div>
+                    <h3>Terminal Linux</h3>
+                    <p>
+                        Apprentissage des commandes principales
+                        pour naviguer dans les répertoires
+                        et effectuer des opérations sur le système.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">📁</div>
+                    <h3>Gestion des fichiers</h3>
+                    <p>
+                        Création, modification, suppression
+                        et organisation des fichiers
+                        et des répertoires.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🔐</div>
+                    <h3>Utilisateurs et permissions</h3>
+                    <p>
+                        Découverte des utilisateurs, des groupes
+                        et des droits d'accès aux fichiers
+                        sous Linux.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROGRAMMATION -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>03. Programmation</h2>
+                <p class="section-description">
+                    Utilisation de Python pour développer des
+                    programmes répondant à des besoins précis.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>
+                        Développement de programmes simples
+                        à partir de consignes et de cahiers
+                        des charges.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">📦</div>
+                    <h3>Variables et données</h3>
+                    <p>
+                        Utilisation des variables, des types
+                        de données et des structures permettant
+                        de stocker des informations.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🔁</div>
+                    <h3>Conditions et boucles</h3>
+                    <p>
+                        Utilisation des structures conditionnelles
+                        et répétitives pour contrôler le
+                        fonctionnement d'un programme.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">⚙</div>
+                    <h3>Fonctions</h3>
+                    <p>
+                        Organisation du code en plusieurs fonctions
+                        afin de rendre les programmes plus
+                        lisibles et structurés.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIRTUALISATION -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>04. Virtualisation</h2>
+                <p class="section-description">
+                    Utilisation de machines virtuelles pour
+                    découvrir différents systèmes d'exploitation
+                    et créer des environnements de test.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🖥</div>
+                    <h3>VirtualBox</h3>
+                    <p>
+                        Utilisation de VirtualBox pour créer,
+                        configurer et démarrer des machines
+                        virtuelles.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🐧</div>
+                    <h3>Machines Linux</h3>
+                    <p>
+                        Installation et utilisation de systèmes
+                        Linux dans des environnements virtuels,
+                        notamment Debian et Kali Linux.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🧪</div>
+                    <h3>Environnements de test</h3>
+                    <p>
+                        Découverte des environnements isolés
+                        permettant d'expérimenter et d'apprendre
+                        sans modifier directement le système
+                        principal.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CYBERSECURITE -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>05. Cybersécurité</h2>
+                <p class="section-description">
+                    Premières découvertes des enjeux de sécurité
+                    informatique et des méthodes d'analyse
+                    des communications réseau.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🔎</div>
+                    <h3>Wireshark</h3>
+                    <p>
+                        Utilisation de Wireshark en travaux pratiques
+                        pour capturer et analyser des trames
+                        échangées sur un réseau.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🎣</div>
+                    <h3>Hameçonnage</h3>
+                    <p>
+                        Sensibilisation aux techniques de phishing,
+                        smishing et vishing, ainsi qu'aux risques
+                        liés aux messages frauduleux.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🛡</div>
+                    <h3>Sécurité des réseaux</h3>
+                    <p>
+                        Découverte des risques informatiques
+                        et des principes permettant de protéger
+                        les systèmes et les infrastructures réseau.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">⚠</div>
+                    <h3>Attaques informatiques</h3>
+                    <p>
+                        Étude théorique des attaques DDoS
+                        et de leurs conséquences sur la disponibilité
+                        des services informatiques.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPETENCES PERSONNELLES -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>06. Compétences personnelles</h2>
+                <p class="section-description">
+                    Des qualités que je cherche à développer
+                    au cours de ma formation et de mes expériences.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Autonomie</h3>
+                    <p>
+                        Développer ma capacité à rechercher
+                        des solutions et à progresser
+                        dans l'apprentissage de nouvelles notions.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">📋</div>
+                    <h3>Organisation</h3>
+                    <p>
+                        Organiser mon travail, suivre les consignes
+                        et structurer mes réalisations.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🔍</div>
+                    <h3>Curiosité technique</h3>
+                    <p>
+                        M'intéresser au fonctionnement des systèmes
+                        informatiques et chercher à comprendre
+                        les technologies utilisées.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🧩</div>
+                    <h3>Résolution de problèmes</h3>
+                    <p>
+                        Analyser une difficulté, rechercher
+                        son origine et tester différentes
+                        solutions pour la résoudre.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUTILS -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>Mes outils techniques</h2>
+                <p class="section-description">
+                    Les principaux logiciels et environnements
+                    que j'utilise ou découvre pendant ma formation.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <div class="card-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Programmation et développement de scripts.</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🐧</div>
+                    <h3>Debian</h3>
+                    <p>Découverte et utilisation de Linux.</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🖥</div>
+                    <h3>VirtualBox</h3>
+                    <p>Création et utilisation de machines virtuelles.</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🔎</div>
+                    <h3>Wireshark</h3>
+                    <p>Capture et analyse de trames réseau.</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Visual Studio Code</h3>
+                    <p>Édition et développement de code.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBJECTIFS -->
+
+        <section class="content-section">
+
+            <div class="professional-card">
+
+                <p class="section-label">PROGRESSION</p>
+
+                <h2>Mes objectifs de progression</h2>
+
+                <p>
+                    Je souhaite continuer à développer mes compétences
+                    en réseaux et en administration des systèmes.
+                    Mon objectif est également d'approfondir
+                    progressivement mes connaissances en cybersécurité,
+                    notamment dans les domaines du pentesting
+                    et de la sécurisation des infrastructures.
+                </p>
+
+                <p>
+                    Les prochaines étapes de ma formation me permettront
+                    de consolider mes bases techniques et de découvrir
+                    de nouvelles méthodes et technologies.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIED DE PAGE -->
+
+        <footer class="footer">
+            <p>
+                © 2026 - Portfolio BUT Réseaux & Télécommunications
+            </p>
+            <p>
+                IUT de Béziers
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

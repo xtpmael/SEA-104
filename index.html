@@ -1,0 +1,349 @@
+<!--
+FICHIER : index.html
+PROJET : Portfolio professionnel - SAÉ 14
+LANGAGE : HTML5
+
+DESCRIPTION :
+Page d'accueil principale du portfolio. Elle constitue le
+point d'entrée du site et permet au visiteur de découvrir
+rapidement le profil de l'étudiant.
+
+CONTENU ATTENDU :
+- Présentation personnelle.
+- Nom et prénom.
+- Formation : BUT Réseaux et Télécommunications.
+- Établissement : IUT de Béziers.
+- Présentation rapide des domaines d'intérêt.
+- Introduction au projet professionnel.
+- Liens vers les différentes pages du portfolio.
+- Accès au profil LinkedIn.
+
+STRUCTURE :
+1. En-tête et barre de navigation.
+2. Section de présentation principale.
+3. Présentation rapide du profil.
+4. Aperçu des compétences.
+5. Aperçu des projets.
+6. Pied de page.
+
+OBJECTIF :
+Donner une première impression professionnelle et permettre
+une navigation simple vers les autres rubriques.
+
+DÉPENDANCES :
+- css/styles.css
+- js/script.js
+- images/profil/
+- images/logos/
+-->
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portfolio étudiant en BUT Réseaux et Télécommunications, spécialisé dans les réseaux et intéressé par la cybersécurité.">
+
+    <title>Portfolio | Étudiant BUT R&T</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ==========================================
+         MENU LATERAL
+    =========================================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">&lt;/&gt;</span>
+            <span>PORTFOLIO<span class="blue">.DEV</span></span>
+        </div>
+
+        <div class="profile">
+            <div class="profile-picture">MB</div>
+            <h2>Étudiant BUT R&T</h2>
+            <p>Réseaux & Cybersécurité</p>
+        </div>
+
+        <nav class="navigation">
+
+            <p class="nav-title">MENU PRINCIPAL</p>
+
+            <a href="index.html" class="nav-link active">
+                <span>⌂</span> Accueil
+            </a>
+
+            <a href="parcours.html" class="nav-link">
+                <span>▤</span> Mon parcours
+            </a>
+
+            <a href="competences.html" class="nav-link">
+                <span>⌘</span> Compétences
+            </a>
+
+            <a href="projets.html" class="nav-link">
+                <span>◈</span> Mes projets
+            </a>
+
+            <a href="professionnel.html" class="nav-link">
+                <span>◎</span> Projet professionnel
+            </a>
+
+            <a href="interview.html" class="nav-link">
+                <span>▣</span> Interviews
+            </a>
+
+            <a href="developpement.html" class="nav-link">
+                <span>◉</span> Développement
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                <span>✉</span> Contact
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>SAÉ 14</p>
+            <p>BUT Réseaux et Télécommunications</p>
+            <p>IUT de Béziers</p>
+        </div>
+
+    </aside>
+
+
+    <!-- ==========================================
+         CONTENU PRINCIPAL
+    =========================================== -->
+
+    <main class="main-content">
+
+        <!-- PRESENTATION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="section-label">
+                    <span class="status-dot"></span>
+                    PORTFOLIO PROFESSIONNEL
+                </p>
+
+                <h1>
+                    Bonjour, je suis <span class="blue">Maël Bes</span>.
+                </h1>
+
+                <h2>
+                    Étudiant en Réseaux et Télécommunications
+                </h2>
+
+                <p class="hero-description">
+                    Actuellement en première année de BUT Réseaux
+                    et Télécommunications à l'IUT de Béziers,
+                    je développe mes compétences dans les domaines
+                    des réseaux informatiques, des systèmes et
+                    de la cybersécurité.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="parcours.html" class="button-primary">
+                        Découvrir mon parcours
+                    </a>
+
+                    <a href="projets.html" class="button-secondary">
+                        Voir mes projets
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="terminal">
+
+                    <div class="terminal-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <p>terminal@portfolio</p>
+                    </div>
+
+                    <div class="terminal-content">
+                        <p><span class="green">user@portfolio</span>:~$ whoami</p>
+                        <p>Étudiant BUT R&T</p>
+
+                        <p><span class="green">user@portfolio</span>:~$ interests</p>
+                        <p>Networks</p>
+                        <p>Cybersecurity</p>
+                        <p>Systems</p>
+
+                        <p><span class="green">user@portfolio</span>:~$ status</p>
+                        <p class="blue">Learning and improving...</p>
+                        <p><span class="green">user@portfolio</span>:~$ <span class="cursor">_</span></p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- PRESENTATION RAPIDE -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <p class="section-label">01 / PRÉSENTATION</p>
+                <h2>À propos de moi</h2>
+            </div>
+
+            <p class="section-description">
+                Je suis actuellement étudiant en BUT Réseaux
+                et Télécommunications. Je m'intéresse particulièrement
+                à l'administration des systèmes, aux infrastructures
+                réseau et à la sécurité informatique.
+
+                Mon objectif est de développer progressivement
+                mes compétences techniques et de construire
+                mon projet professionnel dans le domaine
+                de la cybersécurité et de la défense.
+            </p>
+
+        </section>
+
+
+        <!-- COMPETENCES -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <p class="section-label">02 / SAVOIR-FAIRE</p>
+                <h2>Mes domaines techniques</h2>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <span class="card-icon">&lt;/&gt;</span>
+                    <h3>Réseaux</h3>
+                    <p>
+                        Adressage IP, protocoles réseau,
+                        architectures et communications.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-icon">$_</span>
+                    <h3>Systèmes Linux</h3>
+                    <p>
+                        Découverte de Debian, commandes terminal,
+                        utilisateurs et permissions.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-icon">{ }</span>
+                    <h3>Programmation</h3>
+                    <p>
+                        Apprentissage de Python, algorithmique
+                        et développement de scripts.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-icon">⌑</span>
+                    <h3>Cybersécurité</h3>
+                    <p>
+                        Découverte des menaces informatiques
+                        et des principes de sécurisation.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJETS -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <p class="section-label">03 / RÉALISATIONS</p>
+                <h2>Quelques projets</h2>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card project-card">
+                    <p class="project-category">PROJET PERSONNEL</p>
+                    <h3>TURRET-01</h3>
+                    <p>
+                        Conception d'une mini-tourelle motorisée
+                        basée sur Arduino Nano et impression 3D.
+                    </p>
+                    <a href="projets.html">Découvrir le projet →</a>
+                </article>
+
+                <article class="info-card project-card">
+                    <p class="project-category">FORMATION</p>
+                    <h3>Travaux pratiques Linux</h3>
+                    <p>
+                        Manipulation de Debian, commandes système
+                        et gestion des utilisateurs.
+                    </p>
+                    <a href="projets.html">Voir les réalisations →</a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJET PROFESSIONNEL -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <p class="section-label">04 / OBJECTIF</p>
+                <h2>Mon projet professionnel</h2>
+            </div>
+
+            <div class="professional-card">
+
+                <h3>Cybersécurité & Défense</h3>
+
+                <p>
+                    Je souhaite orienter mon parcours vers
+                    les métiers des réseaux et de la cybersécurité,
+                    avec un intérêt particulier pour le domaine
+                    de la défense.
+                </p>
+
+                <a href="professionnel.html" class="button-primary">
+                    En savoir plus
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+            <p>Portfolio professionnel – SAÉ 104</p>
+            <p>BUT Réseaux et Télécommunications – IUT de Béziers</p>
+            <p>© 2026 – Tous droits réservés</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
