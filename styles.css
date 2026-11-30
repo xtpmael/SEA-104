@@ -1,0 +1,525 @@
+/*
+=========================================================
+FICHIER : styles.css
+PROJET : Portfolio professionnel - SAÉ 14
+LANGAGE : CSS3
+
+DESCRIPTION :
+Feuille de style principale du portfolio.
+Elle définit l'identité visuelle et la mise en page
+commune à toutes les pages du site.
+
+CONTENU ATTENDU :
+
+1. CONFIGURATION GÉNÉRALE
+- Réinitialisation des marges.
+- Gestion des dimensions.
+- Police principale.
+- Couleurs principales.
+- Variables CSS.
+
+2. STRUCTURE
+- Corps de page.
+- Conteneurs.
+- Sections.
+- Titres et paragraphes.
+- Espacements.
+
+3. NAVIGATION
+- Barre de navigation.
+- Liens.
+- États actifs.
+- Menu responsive.
+
+4. COMPOSANTS
+- Boutons.
+- Cartes.
+- Blocs de compétences.
+- Fiches projets.
+- Frise chronologique.
+- Fiches interviews.
+- Cartes de veille.
+
+5. RESPONSIVE DESIGN
+- Adaptation ordinateur.
+- Adaptation tablette.
+- Adaptation smartphone.
+- Gestion des menus mobiles.
+- Adaptation des images et des grilles.
+
+6. ACCESSIBILITÉ ET LISIBILITÉ
+- Contrastes suffisants.
+- Tailles de texte adaptées.
+- États de focus visibles.
+- Espacements cohérents.
+
+OBJECTIF :
+Garantir une identité graphique cohérente, une navigation
+agréable et une présentation professionnelle sur toutes
+les pages du portfolio.
+
+CONTRAINTES :
+- Éviter les répétitions de styles.
+- Privilégier les classes réutilisables.
+- Utiliser des variables CSS.
+- Organiser le code par sections.
+=========================================================
+*/
+
+
+/* ==========================================
+   CONFIGURATION GENERALE
+========================================== */
+
+:root {
+    --background: #080e1a;
+    --sidebar: #0c1525;
+    --card: #111e32;
+    --blue: #1685ff;
+    --blue-light: #43a5ff;
+    --text: #eaf1fa;
+    --text-secondary: #91a1b7;
+    --border: #1d2c42;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   MENU LATERAL
+========================================== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    padding: 30px 20px;
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 19px;
+    margin-bottom: 45px;
+}
+
+.logo-icon {
+    color: var(--blue);
+    font-size: 25px;
+}
+
+.blue {
+    color: var(--blue-light);
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-picture {
+    width: 75px;
+    height: 75px;
+    margin: auto auto 15px;
+    border-radius: 50%;
+    background: #153b68;
+    border: 2px solid var(--blue);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.profile h2 {
+    font-size: 15px;
+}
+
+.profile p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.nav-title {
+    color: #63758e;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-secondary);
+    padding: 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-link span {
+    margin-right: 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #142d4b;
+    color: var(--blue-light);
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+
+/* ==========================================
+   CONTENU PRINCIPAL
+========================================== */
+
+.main-content {
+    margin-left: 260px;
+    padding: 55px 7%;
+    max-width: 1600px;
+}
+
+.hero {
+    min-height: 470px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.section-label {
+    color: var(--blue-light);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #26d98b;
+    margin-right: 8px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero h2 {
+    font-size: 20px;
+    color: var(--text-secondary);
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero-description,
+.section-description {
+    color: var(--text-secondary);
+    max-width: 650px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.button-primary,
+.button-secondary {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.button-primary {
+    background: var(--blue);
+    color: white;
+}
+
+.button-primary:hover {
+    background: var(--blue-light);
+}
+
+.button-secondary {
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.button-secondary:hover {
+    border-color: var(--blue);
+}
+
+
+/* ==========================================
+   TERMINAL
+========================================== */
+
+.terminal {
+    background: #050a12;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px #0005;
+}
+
+.terminal-header {
+    background: #111c2d;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.terminal-header span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #53647c;
+}
+
+.terminal-header p {
+    margin-left: 10px;
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+.terminal-content {
+    padding: 25px;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.green {
+    color: #36d99a;
+}
+
+.cursor {
+    color: var(--blue-light);
+}
+
+
+/* ==========================================
+   SECTIONS
+========================================== */
+
+.content-section {
+    margin-top: 85px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.info-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-3px);
+}
+
+.card-icon {
+    color: var(--blue-light);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.info-card h3 {
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.info-card p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.project-category {
+    color: var(--blue-light) !important;
+    font-size: 11px !important;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--blue-light);
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   PROJET PROFESSIONNEL
+========================================== */
+
+.professional-card {
+    padding: 35px;
+    border: 1px solid #17477a;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #102746, #101b2c);
+}
+
+.professional-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.professional-card p {
+    color: var(--text-secondary);
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+    margin-top: 90px;
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+        padding: 35px 5%;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 650px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .profile {
+        margin-bottom: 20px;
+    }
+
+    .navigation {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 30px 20px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 25px 0;
+    }
+
+    .content-section {
+        margin-top: 55px;
+    }
+
+}
+/* IMAGE ARMEE DE TERRE */
+
+.army-image {
+    width: 100%;
+    max-width: 400px;
+    height: 180px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.army-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+}
